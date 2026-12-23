@@ -4,7 +4,8 @@ local KAEL_ARMOR	= quest_helper.KAEL_ARMOR;
 
 local QUEST_ITEMS = {
 	quest_helper:melee_helmet(KAEL_ARMOR.Plate_Helmet,		25370),	-- Item: Shining Helm
-	quest_helper:melee_chest(KAEL_ARMOR.Breastplate,		25371),	-- Item: Shining Breastplate
+	-- NMS: key renamed from Breastplate in velious_quest_helper.
+	quest_helper:melee_chest(KAEL_ARMOR.Plate_Breastplate,	25371),	-- Item: Shining Breastplate
 	quest_helper:melee_arms(KAEL_ARMOR.Plate_Vambraces,		25372),	-- Item: Shining Vambraces
 	quest_helper:melee_bracer(KAEL_ARMOR.Plate_Bracer,		25373),	-- Item: Shining Bracer
 	quest_helper:melee_gloves(KAEL_ARMOR.Plate_Gauntlets,	25374),	-- Item: Shining Gauntlets

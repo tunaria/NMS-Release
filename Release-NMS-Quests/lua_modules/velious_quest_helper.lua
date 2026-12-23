@@ -31,7 +31,8 @@ helper.THURG_ARMOR = {
 	Chain_Sleeves			= 24937,
 	Chain_Tunic				= 24935,
 	Plate_Boots				= 24931,
-	Breastplate				= 24928,
+	-- NMS: was Breastplate; now Material_Piece like every other key, in all three zones.
+	Plate_Breastplate		= 24928,
 	Plate_Bracer			= 24932,
 	Plate_Gauntlets			= 24934,
 	Plate_Greaves			= 24929,
@@ -41,7 +42,8 @@ helper.THURG_ARMOR = {
 	Silk_Gloves				= 24955,
 	Silk_Pantaloons			= 24950,
 	Silk_Robe				= 24949,
-	Silk_Arms				= 24951,
+	-- NMS: was Silk_Arms; same key as KAEL_ARMOR and SKYSHRINE_ARMOR.
+	Silk_Sleeves			= 24951,
 	Silk_Turban				= 24954,
 	Silk_Wristband			= 24953,
 	Leather_Boots			= 24945,
@@ -54,7 +56,8 @@ helper.THURG_ARMOR = {
 }
 
 helper.SKYSHRINE_ARMOR = {
-	Breastplate				= 24956,
+	-- NMS: was Breastplate; now Material_Piece like every other key, in all three zones.
+	Plate_Breastplate		= 24956,
 	Chain_Boots				= 24966,
 	Chain_Bracer			= 24967,
 	Chain_Coif				= 24968,
@@ -92,7 +95,8 @@ helper.KAEL_ARMOR = {
 	Chain_Leggings			= 24908,
 	Chain_Sleeves			= 24909,
 	Chain_Tunic				= 24907,
-	Breastplate				= 24900,
+	-- NMS: was Breastplate; now Material_Piece like every other key, in all three zones.
+	Plate_Breastplate		= 24900,
 	Plate_Greaves			= 24901,
 	Plate_Boots				= 24903,
 	Plate_Bracer			= 24904,
@@ -226,7 +230,8 @@ function helper:quest_turn_in(event, faction_req, items, callback)
 
 	if faction <= faction_req then
 		for i, quest in ipairs(items) do
-			if item_lib.check_turn_in(event.trade, quest.turn_in) then
+			-- NMS: skip entries rejected by quest_turn_in_item.
+			if not quest.invalid and item_lib.check_turn_in(event.trade, quest.turn_in) then
 				event.other:SummonItem(quest.reward);
 				event.other:QuestReward(event.self,{exp = 1000});
 				callback(self, event);
@@ -292,6 +297,12 @@ function helper:kael_armor_success(e)
 end
 
 function helper:quest_turn_in_item(gem, armor, reward)
+	-- NMS: a nil id is dropped from the turn-in table, so check_turn_in would accept the
+	-- remaining items alone. Mark the entry invalid so quest_turn_in skips it.
+	if gem == nil or armor == nil or reward == nil then
+		eq.debug("[velious_quest_helper] invalid turn-in entry: gem=" .. tostring(gem) .. " armor=" .. tostring(armor) .. " reward=" .. tostring(reward));
+		return {invalid = true}
+	end
 	return {turn_in = {item1 = gem, item2 = gem, item3 = gem, item4 = armor}, reward = reward}
 end
 

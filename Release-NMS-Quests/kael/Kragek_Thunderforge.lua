@@ -4,7 +4,8 @@ local KAEL_ARMOR	= quest_helper.KAEL_ARMOR;
 
 local QUEST_ITEMS = {
 	quest_helper:melee_helmet(KAEL_ARMOR.Plate_Helmet,		25433),	-- Item: Warlord's Crown
-	quest_helper:melee_chest(KAEL_ARMOR.Breastplate,		25434),	-- Item: Warlord's Breastplate
+	-- NMS: key renamed from Breastplate in velious_quest_helper.
+	quest_helper:melee_chest(KAEL_ARMOR.Plate_Breastplate,	25434),	-- Item: Warlord's Breastplate
 	quest_helper:melee_arms(KAEL_ARMOR.Plate_Vambraces,		25435),	-- Item: Warlord's Vambraces
 	quest_helper:melee_bracer(KAEL_ARMOR.Plate_Bracer,		25436),	-- Item: Warlord's Bracer
 	quest_helper:melee_gloves(KAEL_ARMOR.Plate_Gauntlets,	25437),	-- Item: Warlord's Gauntlets

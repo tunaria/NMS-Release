@@ -4,7 +4,8 @@ local SKYSHRINE_ARMOR	= quest_helper.SKYSHRINE_ARMOR;
 
 local QUEST_ITEMS = {
 	quest_helper:melee_helmet(SKYSHRINE_ARMOR.Plate_Helmet,		31182),	-- Items: Crown of the Myrmidon
-	quest_helper:melee_chest(SKYSHRINE_ARMOR.Breastplate,		31183),	-- Items: Breastplate of the Myrmidon
+	-- NMS: key renamed from Breastplate in velious_quest_helper.
+	quest_helper:melee_chest(SKYSHRINE_ARMOR.Plate_Breastplate,	31183),	-- Items: Breastplate of the Myrmidon
 	quest_helper:melee_arms(SKYSHRINE_ARMOR.Plate_Vambraces,	31184),	-- Items: Vambraces of the Myrmidon
 	quest_helper:melee_bracer(SKYSHRINE_ARMOR.Plate_Bracer,		31185),	-- Items: Bracer of the Myrmidon
 	quest_helper:melee_gloves(SKYSHRINE_ARMOR.Plate_Gauntlets,	31186),	-- Items: Gauntlets of the Myrmidon

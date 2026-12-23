@@ -4,7 +4,8 @@ local THURG_ARMOR	= quest_helper.THURG_ARMOR;
 
 local QUEST_ITEMS = {
 	quest_helper:melee_helmet(THURG_ARMOR.Plate_Helmet,		31000),	-- Items: Dark Runed Crown
-	quest_helper:melee_chest(THURG_ARMOR.Breastplate,		31001),	-- Items: Dark Runed Breastplate
+	-- NMS: key renamed from Breastplate in velious_quest_helper.
+	quest_helper:melee_chest(THURG_ARMOR.Plate_Breastplate,	31001),	-- Items: Dark Runed Breastplate
 	quest_helper:melee_arms(THURG_ARMOR.Plate_Vambraces,	31002),	-- Items: Dark Runed Vambraces
 	quest_helper:melee_bracer(THURG_ARMOR.Plate_Bracer,		31003),	-- Items: Dark Runed Bracer
 	quest_helper:melee_gloves(THURG_ARMOR.Plate_Gauntlets,	31004),	-- Items: Dark Runed Gauntlets

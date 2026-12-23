@@ -8,7 +8,8 @@ local QUEST_ITEMS = {
     quest_helper:priest_gloves(THURG_ARMOR.Plate_Gauntlets,	31046),	-- Items: Gauntlets of Forbidden Rites
     quest_helper:priest_bracer(THURG_ARMOR.Plate_Bracer,	31045),	-- Items: Bracers of Forbidden Rites
     quest_helper:priest_arms(THURG_ARMOR.Plate_Vambraces,	31044),	-- Items: Vambraces of Forbidden Rites
-    quest_helper:priest_chest(THURG_ARMOR.Breastplate,		31043),	-- Items: Breastplate of Forbidden Rites
+    -- NMS: key renamed from Breastplate in velious_quest_helper.
+    quest_helper:priest_chest(THURG_ARMOR.Plate_Breastplate,	31043),	-- Items: Breastplate of Forbidden Rites
     quest_helper:priest_helmet(THURG_ARMOR.Plate_Helmet,	31042)	-- Items: Crown of Forbidden Rites
 };
 
