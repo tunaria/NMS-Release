@@ -4,7 +4,8 @@ local KAEL_ARMOR	= quest_helper.KAEL_ARMOR;
 
 local QUEST_ITEMS = {
 	quest_helper:priest_helmet(KAEL_ARMOR.Plate_Helmet,		25391),	-- Item: Templar's Crown
-	quest_helper:priest_chest(KAEL_ARMOR.Breastplate,		25392),	-- Item: Templar's Chestplate
+	-- NMS: key renamed from Breastplate in velious_quest_helper.
+	quest_helper:priest_chest(KAEL_ARMOR.Plate_Breastplate,	25392),	-- Item: Templar's Chestplate
 	quest_helper:priest_arms(KAEL_ARMOR.Plate_Vambraces,	25393),	-- Item: Templar's Vambraces
 	quest_helper:priest_bracer(KAEL_ARMOR.Plate_Bracer,		25394),	-- Item: Templar's Bracer
 	quest_helper:priest_gloves(KAEL_ARMOR.Plate_Gauntlets,	25395),	-- Item: Templar's Gauntlets

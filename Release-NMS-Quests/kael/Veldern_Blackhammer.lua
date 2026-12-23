@@ -4,7 +4,8 @@ local KAEL_ARMOR	= quest_helper.KAEL_ARMOR;
 
 local QUEST_ITEMS = {
 	quest_helper:melee_helmet(KAEL_ARMOR.Plate_Helmet,		25349),	-- Item: Malevolent Crown
-	quest_helper:melee_chest(KAEL_ARMOR.Breastplate,		25350),	-- Item: Malevolent Breastplate
+	-- NMS: key renamed from Breastplate in velious_quest_helper.
+	quest_helper:melee_chest(KAEL_ARMOR.Plate_Breastplate,	25350),	-- Item: Malevolent Breastplate
 	quest_helper:melee_arms(KAEL_ARMOR.Plate_Vambraces,		25351),	-- Item: Malevolent Vambraces
 	quest_helper:melee_bracer(KAEL_ARMOR.Plate_Bracer,		25352),	-- Item: Malevolent Bracer
 	quest_helper:melee_gloves(KAEL_ARMOR.Plate_Gauntlets,	25353),	-- Item: Malevolent Gauntlets

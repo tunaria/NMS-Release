@@ -4,7 +4,8 @@ local SKYSHRINE_ARMOR	= quest_helper.SKYSHRINE_ARMOR;
 
 local QUEST_ITEMS = {
 	quest_helper:melee_helmet(SKYSHRINE_ARMOR.Plate_Helmet,		31133),	-- Items: Helm of Twilight
-	quest_helper:melee_chest(SKYSHRINE_ARMOR.Breastplate,		31134),	-- Items: Breastplate of Twilight
+	-- NMS: key renamed from Breastplate in velious_quest_helper.
+	quest_helper:melee_chest(SKYSHRINE_ARMOR.Plate_Breastplate,	31134),	-- Items: Breastplate of Twilight
 	quest_helper:melee_arms(SKYSHRINE_ARMOR.Plate_Vambraces,	31135),	-- Items: Vambraces of Twilight
 	quest_helper:melee_bracer(SKYSHRINE_ARMOR.Plate_Bracer,		31136),	-- Items: Bracer of Twilight
 	quest_helper:melee_gloves(SKYSHRINE_ARMOR.Plate_Gauntlets,	31137),	-- Items: Gauntlets of Twilight

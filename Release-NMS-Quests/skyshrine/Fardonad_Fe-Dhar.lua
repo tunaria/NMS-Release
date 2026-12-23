@@ -4,7 +4,8 @@ local SKYSHRINE_ARMOR	= quest_helper.SKYSHRINE_ARMOR;
 
 local QUEST_ITEMS = {
 	quest_helper:priest_helmet(SKYSHRINE_ARMOR.Plate_Helmet,	31140),	-- Items: Akkirus' Crown of the Risen
-	quest_helper:priest_chest(SKYSHRINE_ARMOR.Breastplate,		31141),	-- Items: Akkirus' Chestplate of the Risen
+	-- NMS: key renamed from Breastplate in velious_quest_helper.
+	quest_helper:priest_chest(SKYSHRINE_ARMOR.Plate_Breastplate,	31141),	-- Items: Akkirus' Chestplate of the Risen
 	quest_helper:priest_arms(SKYSHRINE_ARMOR.Plate_Vambraces,	31142),	-- Items: Akkirus' Vambraces of the Risen
 	quest_helper:priest_bracer(SKYSHRINE_ARMOR.Plate_Bracer,	31143),	-- Items: Akkirus' Bracelet of the Risen
 	quest_helper:priest_gloves(SKYSHRINE_ARMOR.Plate_Gauntlets,	31144),	-- Items: Akkirus' Gauntlets of the Risen
